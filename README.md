@@ -2,7 +2,7 @@
 
 **Internship Assignment**
 
-**Student Name:**S.Aswatha
+**Student Name:** S.Aswatha
 
 ## Topics Covered
 - Graph Representation
